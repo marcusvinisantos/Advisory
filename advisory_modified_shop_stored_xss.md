@@ -2,11 +2,11 @@
 ![RedScan Research Team](https://img.shields.io/badge/REDSCAN-RESEARCH_TEAM-red?style=flat-square&labelColor=555555) ![CWE-79](https://img.shields.io/badge/CWE--79-555555?style=flat-square) ![Stored XSS](https://img.shields.io/badge/STORED_XSS-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-MEDIUM-yellow?style=flat-square&labelColor=555555)
 
 > **Publication date:** 12/11/2026
-> **Last updated:** 12/11/2026
-> **Severity:** Medium
-> **CVSS:** 5.4 — `CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N`
+> **Last updated:** 16/12/2026
+> **Severity:** Low
+> **CVSS:** 2.4 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N/E:P/RL:O/RC:C`
 > **CWE:** CWE-79 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
-> **Status:** Under investigation
+> **Status:** CVE published
 
 ---
 
@@ -73,9 +73,29 @@ No direct, intentional service interruption. Availability impact is considered n
 
 ### CVSS
 
-- **Score:** 5.4
-- **Severity:** Medium
-- **Vector:** `CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N`
+CVSS 4.0
+
+* Score: 4.8
+* Severity: Medium
+* Vector: `CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P`
+
+CVSS 3.1
+
+* Score: 2.4
+* Severity: Low
+* Vector: `CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N/E:P/RL:O/RC:C`
+
+CVSS 3.0
+
+* Score: 2.4
+* Severity: Low
+* Vector: `CVSS:3.0/AV:N/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N/E:P/RL:O/RC:C`
+
+CVSS 2.0
+
+* Score: 3.3
+* Severity: -
+* Vector: `AV:N/AC:L/Au:M/C:N/I:P/A:N/E:POC/RL:OF/RC:C`
 
 ### CWE
 
@@ -273,14 +293,14 @@ admin/currencies\.php.*(title=).*(%3C|<)(svg|script|img|iframe).*(onload|onerror
 
 | Date | Event |
 |---|---|
-| [DD/MM/YYYY] | Vulnerability identified |
-| [DD/MM/YYYY] | First notification sent to the vendor |
+| [12/11/2026] | Vulnerability identified |
+| [12/11/2016] | First notification sent to the vendor |
 | [DD/MM/YYYY] | Acknowledgement of receipt |
-| [DD/MM/YYYY] | Vulnerability validated |
-| [DD/MM/YYYY] | CVE requested / reserved |
+| [13/12/2026] | Vulnerability validated |
+| [13/12/2026] | CVE requested / reserved |
 | [DD/MM/YYYY] | Fix made available |
 | 12/11/2026 | Advisory published |
-| 12/11/2026 | Last update |
+| 16/12/2026 | Last update |
 
 ---
 
@@ -316,7 +336,6 @@ A research group of students and instructors from **RedScan Academy**.
 
 - CWE-79: https://cwe.mitre.org/data/definitions/79.html
 - CAPEC-592: https://capec.mitre.org/data/definitions/592.html
-- Vector: [`CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N`](https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N) — 5.4 (Medium)
 
 ---
 
