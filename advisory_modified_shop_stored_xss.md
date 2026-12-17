@@ -1,5 +1,5 @@
 # Security Advisory — Stored Cross-Site Scripting (XSS) in Modified eCommerce Shopsoftware (Currencies "Title" field)
-![RedScan Research Team](https://img.shields.io/badge/REDSCAN-RESEARCH_TEAM-red?style=flat-square&labelColor=555555) ![CWE-79](https://img.shields.io/badge/CWE--79-555555?style=flat-square) ![Stored XSS](https://img.shields.io/badge/STORED_XSS-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-MEDIUM-yellow?style=flat-square&labelColor=555555) ![CVE-2026-150472](https://img.shields.io/badge/CVE--2026--150472-red?style=flat-square)
+![RedScan Research Team](https://img.shields.io/badge/REDSCAN-RESEARCH_TEAM-red?style=flat-square&labelColor=555555) ![CWE-79](https://img.shields.io/badge/CWE--79-555555?style=flat-square) ![Stored XSS](https://img.shields.io/badge/STORED_XSS-orange?style=flat-square) ![Severity Low](https://img.shields.io/badge/SEVERITY-LOW-green?style=flat-square&labelColor=555555) ![CVE-2026-150472](https://img.shields.io/badge/CVE--2026--150472-red?style=flat-square)
 
 > **Publication date:** 12/11/2026
 > **Last updated:** 16/12/2026
