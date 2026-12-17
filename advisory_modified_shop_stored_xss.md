@@ -7,6 +7,7 @@
 > **CVSS:** 2.4 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N/E:P/RL:O/RC:C`
 > **CWE:** CWE-79 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
 > **Status:** CVE published
+> **Vendor Resolved new version:** 3.3.1
 
 ---
 
@@ -294,13 +295,13 @@ admin/currencies\.php.*(title=).*(%3C|<)(svg|script|img|iframe).*(onload|onerror
 | Date | Event |
 |---|---|
 | [12/11/2026] | Vulnerability identified |
-| [12/11/2016] | First notification sent to the vendor |
-| [DD/MM/YYYY] | Acknowledgement of receipt |
+| [12/11/2026] | First notification sent to the vendor |
+| [12/11/2026] | Acknowledgement of receipt |
 | [13/12/2026] | Vulnerability validated |
 | [13/12/2026] | CVE requested / reserved |
-| [DD/MM/YYYY] | Fix made available |
-| 12/11/2026 | Advisory published |
-| 16/12/2026 | Last update |
+| [08/12/2026] | Fix made available |
+| [12/11/2026] | Advisory published |
+| [16/12/2026]| Last update |
 
 ---
 
@@ -308,9 +309,9 @@ admin/currencies\.php.*(title=).*(%3C|<)(svg|script|img|iframe).*(onload|onerror
 
 - **Vendor:** Modified eCommerce Shopsoftware
 - **Channel used:** [email, form, bug bounty program, CERT, etc. — to be completed]
-- **Date of first notification:** [DD/MM/YYYY]
-- **Response status:** [Responded / No response / Under analysis]
-- **Vendor position:** [Objective summary — to be completed]
+- **Date of first notification:** [08/12/2026]
+- **Response status:** [Responded]
+- **Vendor position:** [Resolved]
 
 ---
 
@@ -344,7 +345,9 @@ A research group of students and instructors from **RedScan Academy**.
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 12/11/2026 | Initial publication |
-
+| 1.0 | 08/12/2026 | Vendor Resolved |
+| 1.0 | 08/12/2026 | New Version Updated 3.3.1 |
+| 1.0 | 13/12/2026 | CVE Published |
 ---
 
 ## 18. Legal notice
